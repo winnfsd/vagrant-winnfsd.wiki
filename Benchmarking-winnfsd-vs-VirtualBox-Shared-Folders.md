@@ -32,6 +32,10 @@ NFS dwarfs vboxsf's read/reread performance, while in other I/O tests, vboxsf ou
 
 Unfortunately, there are pros and cons to each of the many host/guest file sharing solutions--even more than I had anticipated. For my needs, NFS would seem to perform best, but if I were looking at development of another type (where, say, writes were more important), I'd stick to VirtualBox shared folders (or some other solution).
 
+## Follow-up
+
+I began to investigate this plugin because I was having very slow start-up times of my local web application (a Lucee application). With code in a VirtualBox shared folder, my site started in 390s, and restarted in 330s. Now that I've switched to an NFS shared folder, the site starts in 45s and restarts in 27s.
+
 ## Notes
 
 ### iozone commands
