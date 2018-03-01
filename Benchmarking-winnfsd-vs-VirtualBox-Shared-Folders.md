@@ -6,10 +6,10 @@ Note: In these benchmarks, I have ignored tests where the record size is less th
 <table>
 <caption>NFS read and reread performance is extremely high (so much so that other statistics are dwarfed).</caption>
 <tr><td>
-![image](https://cloud.githubusercontent.com/assets/479475/7027132/e648e106-dd1b-11e4-98b9-9fce5091d115.png)
+<img src="https://cloud.githubusercontent.com/assets/479475/7027132/e648e106-dd1b-11e4-98b9-9fce5091d115.png" />
 
 </td><td>
-![image](https://cloud.githubusercontent.com/assets/479475/7027140/ebdf8ffc-dd1b-11e4-8dc6-4eb1af33f70e.png)
+<img src="https://cloud.githubusercontent.com/assets/479475/7027140/ebdf8ffc-dd1b-11e4-8dc6-4eb1af33f70e.png" />
 
 </td>
 </tr>
@@ -19,9 +19,9 @@ Note: In these benchmarks, I have ignored tests where the record size is less th
 <table>
 <caption>NFS read and reread are allowed to go off the chart, so that the other stats can be compared.</caption>
 <tr><td>
-![image](https://cloud.githubusercontent.com/assets/479475/7027005/195ef28e-dd1b-11e4-8618-28f6ffe9c933.png)
+<img src="https://cloud.githubusercontent.com/assets/479475/7027005/195ef28e-dd1b-11e4-8618-28f6ffe9c933.png" />
 </td><td>
-![image](https://cloud.githubusercontent.com/assets/479475/7027023/360559fa-dd1b-11e4-8495-a1e76e794de3.png)
+<img src="https://cloud.githubusercontent.com/assets/479475/7027023/360559fa-dd1b-11e4-8495-a1e76e794de3.png" />
 </td>
 </tr>
 <table>
