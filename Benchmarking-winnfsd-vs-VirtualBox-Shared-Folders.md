@@ -1,6 +1,6 @@
 # Benchmarking winnfsd vs. VirtualBox Shared Folder I/O
 
-<blockquote><strong>Update</strong> - March 1, 2018: VirtualBox 5.0.2 provided performance improvements to native VirtualBox sharing (vboxsf). However, I have not re-benchmarked since.</blockquote>
+<blockquote><strong>Update</strong> - March 1, 2018: VirtualBox 5.0.2 provided <a href="https://github.com/winnfsd/vagrant-winnfsd/issues/46#issuecomment-317199135" target="blank">performance improvements</a> to native VirtualBox sharing (vboxsf). However, I have not re-benchmarked since.</blockquote>
 
 Note: In these benchmarks, I have ignored tests where the record size is less than the file size, and I am only showing cases where record size equals file size.
 
